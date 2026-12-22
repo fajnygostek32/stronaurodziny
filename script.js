@@ -11,35 +11,35 @@
  */
 const ASSETS = { 
   kartka: {
-    src: "./images/kartkaurodzinowa.WEBP",
+    src: "./images/kartkaurodzinowa.webp",
     saturation: 1.10,
     contrast: 1.03,
     position: "center"
   },
 
   serca: {
-    src: "./images/serca.WEBP",
+    src: "./images/serca.webp",
     saturation: 1.10,
     contrast: 1.03,
     position: "center"
   },
 
   list: {
-    src: "./images/list.WEBP",
+    src: "./images/list.webp",
     saturation: 1.08,
     contrast: 1.03,
     position: "center"
   },
 
   sercetort: {
-    src: "./images/sercetort.WEBP",
+    src: "./images/sercetort.webp",
     saturation: 1.12,
     contrast: 1.03,
     position: "center"
   },
 
   kwiaty: {
-    src: "./images/kwiaty.WEBP",
+    src: "./images/kwiaty.webp",
     saturation: 1.16,
     contrast: 1.03,
     position: "center"
@@ -58,7 +58,7 @@ const ASSETS = {
  * Jeśli Twoje pliki mają rozszerzenie .JPG zamiast .jpg,
  * zmień poniższą stałą na ".JPG".
  */
-const ALBUM_EXTENSION = ".JPG";
+const ALBUM_EXTENSION = ".jpg";
 const NUMBERED_PHOTO_COUNT = 38;
 
 /*
