@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#fbf5ef">
+  <meta
+    name="description"
+    content="Urodzinowa niespodzianka dla Mysy — ciepłe słowa, miłość i album wyjątkowych chwil."
+  >
+
+  <title>Wszystkiego najlepszego, Mysa ♡</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+
+<body class="is-locked">
+  <!-- EKRAN POWITALNY -->
+  <section
+    class="welcome"
+    id="welcome"
+    aria-labelledby="welcome-title"
+  >
+    <div class="welcome-content">
+      <p class="eyebrow">Mała niespodzianka. Wielkie uczucia.</p>
+
+      <h1 id="welcome-title">Wszystkiego Najlepszego Mysa</h1>
+
+      <p class="welcome-description">
+        Ten mały kawałek świata powstał tylko dla Ciebie.
+      </p>
+
+      <button
+        class="heart-button"
+        id="enter-button"
+        type="button"
+        aria-label="Otwórz urodzinową stronę dla Mysy"
+        aria-describedby="enter-hint"
+        aria-controls="site"
+      >
+        <span class="heart-shape" aria-hidden="true"></span>
+        <span class="heart-mark" aria-hidden="true">♡</span>
+      </button>
+
+      <p class="enter-hint" id="enter-hint">
+        Kliknij serce, aby wejść
+      </p>
+
+      <div class="decoration-strip welcome-decorations" aria-hidden="true">
+        <img
+          src="./images/kwiaty.WEBP"
+          data-asset="kwiaty"
+          alt=""
+          width="80"
+          height="80"
+        >
+        <img
+          src="./images/serca.WEBP"
+          data-asset="serca"
+          alt=""
+          width="80"
+          height="80"
+        >
+        <img
+          src="./images/sercetort.WEBP"
+          data-asset="sercetort"
+          alt=""
+          width="80"
+          height="80"
+        >
+      </div>
+
+      <p class="welcome-note">Przygotowane z myślą o Tobie ♡</p>
+
+      <noscript>
+        <p class="script-warning">
+          Aby otworzyć niespodziankę, włącz JavaScript w przeglądarce
+          i odśwież stronę.
+        </p>
+      </noscript>
+    </div>
+  </section>
+
+  <!-- GŁÓWNA STRONA -->
+  <div id="site" hidden inert>
+    <a class="skip-link" href="#main-content">Przejdź do treści</a>
+
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="#start" aria-label="Dla Mysy — początek strony">
+          <span aria-hidden="true">♡</span> dla Mysy
+        </a>
+
+        <nav aria-label="Nawigacja główna">
+          <a href="#start">Start</a>
+          <span aria-hidden="true">/</span>
+          <a href="#o-tobie">O Tobie</a>
+          <span aria-hidden="true">/</span>
+          <a href="#zdjecia">Zdjęcia</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Znika po prawidłowym uruchomieniu script.js. -->
+    <p class="script-warning" id="script-warning" role="status">
+      Nie udało się jeszcze uruchomić galerii i dodatkowych interakcji.
+      Sprawdź, czy plik script.js znajduje się obok index.html.
+    </p>
+
+    <main id="main-content">
+      <!-- START -->
+      <section
+        class="hero section-shell"
+        id="start"
+        aria-labelledby="hero-title"
+      >
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Dzisiaj świętujemy Ciebie</p>
+
+          <h1 id="hero-title" tabindex="-1">
+            Wszystkiego<br>
+            najlepszego,<br>
+            <em>Mysa!</em>
+          </h1>
+
+          <p class="hero-description">
+            Są osoby, dzięki którym zwykłe dni robią się piękniejsze.
+            Ty jesteś moją ulubioną. Ta strona to małe „dziękuję”
+            za to, że jesteś — i wielkie „kocham Cię”,
+            ukryte w każdym szczególe.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#o-tobie">
+              Mam coś dla Ciebie
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <a class="text-link" href="#zdjecia">
+              Otwórz nasz album ↗
+            </a>
+          </div>
+
+          <p class="hero-footnote">
+            <span aria-hidden="true">♥</span>
+            Jedna wyjątkowa osoba. Tysiąc powodów do uśmiechu.
+          </p>
+        </div>
+
+        <!-- Okładka strony: kartkaurodzinowa.WEBP -->
+        <figure class="hero-cover reveal">
+          <div
+            class="photo-frame cover-frame"
+            data-fallback="Urodzinowa kartka dla Ciebie ♡"
+          >
+            <img
+              src="./images/kartkaurodzinowa.WEBP"
+              data-asset="kartka"
+              alt="Urodzinowa kartka przygotowana dla Mysy"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+
+          <figcaption>
+            <span>Wyjątkowy dzień,</span>
+            <strong>bo jesteś Ty.</strong>
+          </figcaption>
+
+          <span class="photo-stamp" aria-hidden="true">with love ♡</span>
+        </figure>
+      </section>
+
+      <!-- ŚWIECZKI -->
+      <section
+        class="birthday-section section-shell"
+        aria-labelledby="birthday-title"
+      >
+        <div class="birthday-card reveal">
+          <img
+            class="birthday-decoration"
+            src="./images/sercetort.WEBP"
+            data-asset="sercetort"
+            alt=""
+            width="130"
+            height="140"
+            loading="lazy"
+          >
+
+          <div class="birthday-content">
+            <p class="eyebrow">Zatrzymaj się na małą chwilę</p>
+
+            <h2 id="birthday-title">Pomyśl życzenie…</h2>
+
+            <p class="birthday-description">
+              Takie ciche, najważniejsze, tylko Twoje.
+              Nie musisz go zdradzać. Ja po prostu mocno trzymam
+              kciuki, żeby się spełniło.
+            </p>
+
+            <!-- Gasną płomyki CSS. Plik źródłowy zdjęcia nie jest zmieniany. -->
+            <div class="little-cake" id="little-cake" aria-hidden="true">
+              <div class="candles">
+                <span class="candle"></span>
+                <span class="candle"></span>
+                <span class="candle"></span>
+                <span class="candle"></span>
+                <span class="candle"></span>
+              </div>
+
+              <div class="cake-top"></div>
+              <div class="cake-body">♡</div>
+              <div class="cake-plate"></div>
+            </div>
+
+            <button
+              class="button button-primary"
+              id="blow-button"
+              type="button"
+            >
+              Zdmuchnij świeczki
+            </button>
+
+            <p
+              class="wish-message"
+              id="wish-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <img
+            class="birthday-decoration birthday-decoration-right"
+            src="./images/kwiaty.WEBP"
+            data-asset="kwiaty"
+            alt=""
+            width="130"
+            height="140"
+            loading="lazy"
+          >
+        </div>
+      </section>
+
+      <!-- O TOBIE -->
+      <section
+        class="about-section section-shell"
+        id="o-tobie"
+        aria-labelledby="about-title"
+      >
+        <div class="section-heading reveal">
+          <p class="eyebrow">Rozdział pierwszy</p>
+          <h2 id="about-title">O Tobie. <em>I trochę o nas.</em></h2>
+          <p>
+            Nie wszystko da się zamknąć w słowach.
+            Ale dla Ciebie warto spróbować.
+          </p>
+        </div>
+
+        <div class="decoration-strip reveal" aria-hidden="true">
+          <img
+            src="./images/serca.WEBP"
+            data-asset="serca"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+          <span class="decoration-line"></span>
+          <span class="decoration-symbol">♡</span>
+          <span class="decoration-line"></span>
+          <img
+            src="./images/kwiaty.WEBP"
+            data-asset="kwiaty"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card wishes-card reveal">
+            <span class="card-number" aria-hidden="true">01 /</span>
+            <p class="eyebrow">Z całego serca</p>
+            <h3>Życzenia</h3>
+
+            <p>
+              Mysa, życzę Ci poranków, które witają Cię spokojem,
+              i wieczorów, podczas których myślisz:
+              „To był naprawdę dobry dzień”.
+            </p>
+
+            <p>
+              Życzę Ci zdrowia, odwagi do spełniania marzeń
+              i ludzi, przy których nie musisz nikogo udawać.
+              Żeby Twoje serce miało dużo powodów do radości,
+              a jak najmniej powodów do zmartwień.
+            </p>
+
+            <p>
+              Niech spotyka Cię dobro — takie zwyczajne,
+              codzienne, ale też takie, które pojawia się nagle
+              i zostaje w pamięci na długo.
+            </p>
+
+            <p>
+              I proszę, pamiętaj: nie musisz być idealna,
+              żeby być niesamowita. Jesteś wystarczająca
+              dokładnie taka, jaka jesteś.
+            </p>
+
+            <p class="handwritten">
+              Zasługujesz na wszystko, co najczulsze. ♡
+            </p>
+          </article>
+
+          <article class="story-card poem-card reveal">
+            <span class="card-number" aria-hidden="true">02 /</span>
+            <p class="eyebrow">Kilka wersów tylko dla Ciebie</p>
+            <h3>Wiersz</h3>
+
+            <div class="poem">
+              <p>
+                Niech dzisiaj świat na chwilę zwolni,<br>
+                niech ciepłe światło otuli Twój dzień.<br>
+                Niech każde małe „kiedyś” się spełni,<br>
+                a to, co smutne, odpłynie jak cień.
+              </p>
+
+              <p>
+                Niech Twoje serce ma dom w czyichś dłoniach,<br>
+                niech każdy ranek przynosi Ci blask.<br>
+                A ja chcę z Tobą — w słońcu i w słotach —<br>
+                zbierać na szczęście nasz wspólny czas.
+              </p>
+            </div>
+
+            <img
+              class="card-photo"
+              src="./images/kwiaty.WEBP"
+              data-asset="kwiaty"
+              alt=""
+              width="110"
+              height="110"
+              loading="lazy"
+            >
+          </article>
+
+          <article class="story-card letter-card reveal">
+            <div class="letter-heading">
+              <div>
+                <span class="card-number" aria-hidden="true">03 /</span>
+                <p class="eyebrow">Najważniejsze słowa</p>
+                <h3>List do Ciebie</h3>
+              </div>
+
+              <img
+                class="letter-photo"
+                src="./images/list.WEBP"
+                data-asset="list"
+                alt=""
+                width="110"
+                height="110"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="letter-text">
+              <p class="letter-salutation">Moja najdroższa Mysa,</p>
+
+              <p>
+                gdybym mógł dać Ci dzisiaj jeden wyjątkowy prezent,
+                chciałbym, żebyś przez chwilę zobaczyła siebie
+                moimi oczami. Zobaczyła osobę, która wnosi ciepło
+                nawet w najbardziej zwyczajny dzień. Kogoś, przy kim
+                uśmiech przychodzi łatwiej, a świat wydaje się
+                odrobinę łagodniejszy.
+              </p>
+
+              <p>
+                Dziękuję Ci za Twoją obecność. Za rozmowy,
+                które mogłyby trwać bez końca, i za ciszę,
+                w której też jest nam dobrze. Za śmiech,
+                czułość i wszystkie małe gesty, których być może
+                sama nawet nie zauważasz, a które dla mnie
+                znaczą naprawdę wiele.
+              </p>
+
+              <p>
+                Często wracam myślami do
+                <span class="personalize">Naszej rozmowy na urodzinach Emilki</span>.
+                To jedna z tych chwil, które nie potrzebują
+                wielkich słów. Wystarczy je sobie przypomnieć,
+                żeby od razu zrobiło się cieplej na sercu.
+              </p>
+
+              <p>
+                Lubię w Tobie to, że jesteś prawdziwa.
+                Twoje pomysły, Twoje spojrzenie na świat
+                i Twoje drobne przyzwyczajenia. Nawet te rzeczy,
+                które Ty być może uznajesz za niepozorne,
+                sprawiają, że jesteś właśnie Tobą —
+                moją wyjątkową Mysą.
+              </p>
+
+              <p>
+                Chcę, żebyś wiedziała, że nie musisz zawsze
+                być silna. Nie musisz każdego dnia mieć energii,
+                uśmiechu i gotowej odpowiedzi na wszystko.
+                Możesz mieć gorszy dzień i potrzebować odpoczynku.
+                Twoja wartość od tego nie maleje.
+              </p>
+
+              <p>
+                Mam nadzieję, że przed nami jeszcze wiele
+                małych przygód. Spontanicznych wyjść, wspólnych zdjęć,
+                śmiesznych sytuacji i wieczorów, które chciałoby się
+                zatrzymać. Także tych całkiem zwyczajnych,
+                bo z Tobą zwyczajność potrafi być piękna.
+              </p>
+
+              <p>
+                W Twoje urodziny życzę Ci, żebyś czuła się kochana
+                nie tylko od święta. Żebyś miała przestrzeń na marzenia,
+                odwagę do bycia sobą i pewność, że jesteś ważna.
+                Dla mnie jesteś. Bardziej, niż umiem zmieścić
+                na tej stronie.
+              </p>
+
+              <p>
+                Wszystkiego najlepszego, Kochanie.
+                Dziękuję, że jesteś.
+              </p>
+
+              <p class="letter-signature">
+                Z miłością,<br>
+                <span class="personalize">Mateusz</span> ♡
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="decoration-strip reveal" aria-hidden="true">
+          <img
+            src="./images/sercetort.WEBP"
+            data-asset="sercetort"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+          <span class="decoration-line"></span>
+          <span class="decoration-symbol">✧</span>
+          <span class="decoration-line"></span>
+          <img
+            src="./images/serca.WEBP"
+            data-asset="serca"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="reasons-heading reveal">
+          <p class="eyebrow">Mógłbym wymieniać bez końca</p>
+          <h3>Dlaczego jesteś <em>wyjątkowa?</em></h3>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-card reveal">
+            <span class="reason-number">01</span>
+            <h4>Twój uśmiech</h4>
+            <p>
+              Bo potrafi zmienić zwykły dzień w taki,
+              który chce się zapamiętać.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <span class="reason-number">02</span>
+            <h4>Twoje dobre serce</h4>
+            <p>
+              Bo zauważasz innych i zostawiasz po sobie
+              więcej ciepła, niż myślisz.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <span class="reason-number">03</span>
+            <h4>Twój humor</h4>
+            <p>
+              Bo przy Tobie nawet zwyczajne wyjście
+              może zostać ulubionym wspomnieniem.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <span class="reason-number">04</span>
+            <h4>Po prostu Ty</h4>
+            <p>
+              Bo nie potrzebujesz dodatkowego powodu,
+              żeby być kimś ważnym i kochanym.
+            </p>
+          </article>
+        </div>
+
+        <aside class="love-note reveal">
+          <img
+            src="./images/kwiaty.WEBP"
+            data-asset="kwiaty"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+
+          <p>
+            Moje ulubione miejsce?<br>
+            <em>Gdzieś blisko Ciebie.</em>
+          </p>
+
+          <img
+            src="./images/serca.WEBP"
+            data-asset="serca"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+        </aside>
+      </section>
+
+      <!-- KATALOG: glowne.jpg + 1.jpg–38.jpg -->
+      <section
+        class="gallery-section section-shell"
+        id="zdjecia"
+        aria-labelledby="gallery-title"
+      >
+        <div class="section-heading reveal">
+          <p class="eyebrow">Rozdział drugi · nasz album</p>
+
+          <h2 id="gallery-title">
+            Małe chwile.<br>
+            <em>Wielkie znaczenie.</em>
+          </h2>
+
+          <p>
+            Zdjęcia, uśmiechy i chwile, do których chce się wracać.
+            Nasz mały katalog tego, co warto zachować.
+          </p>
+        </div>
+
+        <div class="album-intro reveal">
+          <span class="album-count" id="album-count">39 zdjęć</span>
+          <p>
+            Kliknij dużą okładkę, aby rozpocząć przeglądanie,
+            albo wybierz dowolne zdjęcie poniżej.
+          </p>
+        </div>
+
+        <!-- Generowane przez script.js w ustalonej kolejności. -->
+        <div class="album-grid" id="album-grid"></div>
+
+        <p class="gallery-hint reveal">
+          W powiększeniu użyj strzałek ← →.
+          Widok zamkniesz przyciskiem ×, klawiszem Escape
+          lub kliknięciem tła.
+        </p>
+
+        <div class="decoration-strip reveal" aria-hidden="true">
+          <img
+            src="./images/kwiaty.WEBP"
+            data-asset="kwiaty"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+          <img
+            src="./images/serca.WEBP"
+            data-asset="serca"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+          <img
+            src="./images/sercetort.WEBP"
+            data-asset="sercetort"
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+          >
+        </div>
+      </section>
+
+      <!-- ZAKOŃCZENIE -->
+      <section
+        class="closing-section section-shell"
+        aria-labelledby="closing-title"
+      >
+        <div class="closing-card reveal">
+          <span class="closing-heart" aria-hidden="true">♡</span>
+
+          <p class="eyebrow">A to dopiero początek</p>
+
+          <h2 id="closing-title">
+            Jeszcze tyle pięknych<br>
+            chwil <em>przed Tobą.</em>
+          </h2>
+
+          <p class="closing-description">
+            Niech ten nowy rok Twojego życia będzie pełen dobrych
+            niespodzianek, spokojnych poranków i miłości,
+            która nie potrzebuje okazji.
+          </p>
+
+          <p class="handwritten">Wszystkiego najlepszego, Mysa.</p>
+
+          <div class="closing-decorations" aria-hidden="true">
+            <img
+              src="./images/list.WEBP"
+              data-asset="list"
+              alt=""
+              width="75"
+              height="75"
+              loading="lazy"
+            >
+            <img
+              src="./images/kwiaty.WEBP"
+              data-asset="kwiaty"
+              alt=""
+              width="75"
+              height="75"
+              loading="lazy"
+            >
+          </div>
+
+          <a class="text-link" href="#start">Wróć do początku ↑</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Zrobione z miłością. Tylko dla Ciebie. ♡</p>
+    </footer>
+  </div>
+
+  <!-- POWIĘKSZENIE ZDJĘĆ -->
+  <dialog
+    class="lightbox"
+    id="lightbox"
+    aria-labelledby="lightbox-title"
+    aria-describedby="lightbox-caption"
+  >
+    <div class="lightbox-panel">
+      <div class="lightbox-toolbar">
+        <h2 class="sr-only" id="lightbox-title">Nasz album — podgląd zdjęcia</h2>
+
+        <p id="lightbox-counter"></p>
+
+        <button
+          class="icon-button"
+          id="lightbox-close"
+          type="button"
+          aria-label="Zamknij podgląd zdjęcia"
+          autofocus
+        >×</button>
+      </div>
+
+      <div class="lightbox-image-wrap">
+        <img id="lightbox-image" alt="">
+
+        <p
+          class="lightbox-error"
+          id="lightbox-error"
+          role="status"
+          hidden
+        ></p>
+      </div>
+
+      <div class="lightbox-bottom">
+        <button
+          class="icon-button"
+          id="lightbox-prev"
+          type="button"
+          aria-label="Poprzednie zdjęcie"
+        >←</button>
+
+        <p id="lightbox-caption" aria-live="polite"></p>
+
+        <button
+          class="icon-button"
+          id="lightbox-next"
+          type="button"
+          aria-label="Następne zdjęcie"
+        >→</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div
+    class="confetti-layer"
+    id="confetti-layer"
+    aria-hidden="true"
+  ></div>
+
+  <!--
+    Niezależna obsługa serca.
+    Celowo pozostaje w HTML, aby brak script.js nie blokował wejścia.
+  -->
+  <script>
+    (function () {
+      "use strict";
+
+      var button = document.getElementById("enter-button");
+      var welcome = document.getElementById("welcome");
+      var site = document.getElementById("site");
+      var opening = false;
+
+      if (!button || !welcome || !site) {
+        console.error("Brakuje elementów ekranu powitalnego.");
+        return;
+      }
+
+      button.addEventListener("click", function () {
+        if (opening) return;
+        opening = true;
+
+        site.hidden = false;
+        site.removeAttribute("hidden");
+        site.classList.add("is-entering");
+
+        welcome.classList.add("is-leaving");
+
+        var reduceMotion =
+          typeof window.matchMedia === "function" &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function finishOpening() {
+          welcome.hidden = true;
+          welcome.style.display = "none";
+
+          site.inert = false;
+          site.removeAttribute("inert");
+
+          document.body.classList.remove("is-locked");
+          window.scrollTo(0, 0);
+
+          var title = document.getElementById("hero-title");
+
+          if (title) {
+            title.focus({ preventScroll: true });
+          }
+        }
+
+        window.setTimeout(finishOpening, reduceMotion ? 0 : 650);
+      });
+    })();
+  </script>
+</body>
+</html>
